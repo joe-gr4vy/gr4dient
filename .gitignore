@@ -1,0 +1,5 @@
+# Ignore Node.js modules and dependencies
+node_modules/
+
+# Ignore the file containing secrets (MUST be ignored)
+.env
